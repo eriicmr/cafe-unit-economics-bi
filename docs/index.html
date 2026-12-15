@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Vereda • Bistrô — Commercial &amp; Unit-Economics BI Dashboard | Eric Moraes</title>
+  <meta name="description" content="Interactive 3-page hospitality BI dashboard by Eric Moraes: 3-tier recipe BOM costing, Accrual vs. Counter-Cash P&L bridge, Kasavana &amp; Smith Menu Engineering Matrix, and Payment MDR optimization." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23162b4d'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='16' fill='%23ffffff'%3EV%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-block">
+        <h1>Café Vereda • Bistrô — Commercial &amp; Unit-Economics BI</h1>
+        <p class="brand-meta">End-to-End Hospitality Analytics • Excel 3-Tier BOM → Python ETL → SQL Star Schema → Interactive BI &amp; Power BI DAX • By Eric Moraes</p>
+      </div>
+      <nav class="topbar-actions" aria-label="Project links">
+        <a class="header-link" href="https://github.com/eriicmr/cafe-unit-economics-bi/tree/main/sql" target="_blank" rel="noopener">View 5 SQL Scripts</a>
+        <a class="header-link" href="https://github.com/eriicmr/cafe-unit-economics-bi/blob/main/powerbi/DAX_Measures.dax" target="_blank" rel="noopener">DAX Library</a>
+        <a class="header-link primary" href="https://github.com/eriicmr/cafe-unit-economics-bi" target="_blank" rel="noopener">GitHub Repository →</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="control-bar" aria-label="Dashboard navigation and global filters">
+    <div class="control-inner">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" id="tab-pnl" data-tab="pnl" role="tab" aria-selected="true">1. Executive P&amp;L &amp; Cash Bridge</button>
+        <button class="tab-btn" id="tab-menu" data-tab="menu" role="tab" aria-selected="false">2. Menu Engineering &amp; Repricing</button>
+        <button class="tab-btn" id="tab-ops" data-tab="ops" role="tab" aria-selected="false">3. MDR Fees, AR Aging &amp; Ops</button>
+      </div>
+
+      <div class="slicers">
+        <div class="slicer-group">
+          <label for="filter-month">Month</label>
+          <select id="filter-month" class="slicer-select">
+            <option value="ALL">All 6 Months (Jun–Nov)</option>
+          </select>
+        </div>
+        <div class="slicer-group">
+          <label for="filter-group">Menu Group</label>
+          <select id="filter-group" class="slicer-select">
+            <option value="ALL">All Groups</option>
+            <option value="Kitchen & Food">Kitchen &amp; Food</option>
+            <option value="Coffee & Non-Alcoholic">Coffee &amp; Non-Alcoholic</option>
+            <option value="Bar & Retail">Bar &amp; Retail</option>
+          </select>
+        </div>
+        <div class="slicer-group">
+          <label for="filter-pm">Payment</label>
+          <select id="filter-pm" class="slicer-select">
+            <option value="ALL">All Methods</option>
+          </select>
+        </div>
+        <button id="btn-reset" class="reset-btn" type="button">Reset</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="disclosure-strip">
+      <span><strong>Portfolio Disclosure:</strong> Schema &amp; 3-tier recipe BOM built for a real specialty café launch; entity names, wholesale ingredient prices, and 6-month transactions (Jun–Nov 2026, 2,277 orders) are anonymized &amp; deterministically simulated.</span>
+      <span class="filter-summary" id="active-filter-summary">All 6 Months | All Menu Groups | All Payment Methods</span>
+    </div>
+
+    <!-- Global Executive KPI Strip -->
+    <section class="kpi-grid" aria-label="Key Performance Indicators">
+      <article class="kpi-card">
+        <span class="kpi-label">Net Billed Sales (Accrual)</span>
+        <div class="kpi-value" id="kpi-net">—</div>
+        <span class="kpi-sub" id="kpi-net-sub">—</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Operating Contribution</span>
+        <div class="kpi-value ok" id="kpi-contrib">—</div>
+        <span class="kpi-sub" id="kpi-contrib-sub">—</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Production Cost (CMV %)</span>
+        <div class="kpi-value" id="kpi-cmv">—</div>
+        <span class="kpi-sub" id="kpi-cmv-sub">—</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Counter Cash Contribution</span>
+        <div class="kpi-value" id="kpi-cash">—</div>
+        <span class="kpi-sub" id="kpi-cash-sub">—</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Distinct Tickets</span>
+        <div class="kpi-value" id="kpi-orders">—</div>
+        <span class="kpi-sub" id="kpi-orders-sub">—</span>
+      </article>
+    </section>
+
+    <!-- TAB 1: EXECUTIVE P&L & CASH BRIDGE -->
+    <section class="tab-panel active" id="panel-pnl" role="tabpanel" aria-labelledby="tab-pnl">
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Monthly Revenue Ramp vs. OpEx Break-Even</h2>
+              <p class="panel-subtitle">Net Billed Sales &amp; Operating Contribution against R$ 10.5K monthly fixed-cost benchmark</p>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart-monthly"></canvas>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Accrual-to-Counter-Cash P&amp;L Waterfall</h2>
+              <p class="panel-subtitle">Isolates CMV, tax/MDR erosion, and non-cash working capital (ON HOLD tabs &amp; staff payroll)</p>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart-waterfall"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Category Unit-Economics Breakdown (Active Menu Categories)</h2>
+            <p class="panel-subtitle">Ranked by Operating Contribution • CMV % highlights items above the 35% kitchen target</p>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Menu Group</th>
+                <th class="num">Units</th>
+                <th class="num">Net Sales</th>
+                <th class="num">Sales Share</th>
+                <th class="num">CMV %</th>
+                <th class="num">Operating Contrib.</th>
+                <th class="num">Margin %</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-categories"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: MENU ENGINEERING & REPRICING SIMULATOR -->
+    <section class="tab-panel" id="panel-menu" role="tabpanel" aria-labelledby="tab-menu">
+      <div class="grid-asymmetric">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Partitioned Menu Engineering Matrix (Kasavana &amp; Smith)</h2>
+              <p class="panel-subtitle">Benchmarked within menu group so R$ 8 coffees are never skewed against R$ 57 main dishes</p>
+            </div>
+            <div class="mini-toggle" role="group" aria-label="Menu group selector">
+              <button class="mini-btn matrix-grp-btn active" data-group="Kitchen & Food" type="button">Kitchen &amp; Food</button>
+              <button class="mini-btn matrix-grp-btn" data-group="Coffee & Non-Alcoholic" type="button">Coffee &amp; Drinks</button>
+              <button class="mini-btn matrix-grp-btn" data-group="Bar & Retail" type="button">Bar &amp; Retail</button>
+            </div>
+          </div>
+          <div class="chart-wrap tall">
+            <canvas id="chart-matrix"></canvas>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">What-If Repricing Simulator</h2>
+              <p class="panel-subtitle">Stress-test lifting &gt;35% CMV SKUs back toward target while accounting for demand elasticity &amp; tax/MDR</p>
+            </div>
+          </div>
+
+          <div class="sim-box">
+            <div class="sim-row">
+              <div class="sim-row-head">
+                <label for="slider-lift">Max Price Increase Cap per SKU</label>
+                <span class="sim-val" id="sim-lift-val">+20%</span>
+              </div>
+              <input id="slider-lift" type="range" min="5" max="25" step="1" value="20" />
+            </div>
+
+            <div class="sim-row">
+              <div class="sim-row-head">
+                <label for="slider-elast">Assumed Unit Volume Drop (Elasticity)</label>
+                <span class="sim-val" id="sim-elast-val">-5%</span>
+              </div>
+              <input id="slider-elast" type="range" min="0" max="15" step="1" value="5" />
+            </div>
+
+            <div class="sim-metrics">
+              <div class="sim-stat">
+                <div class="sim-stat-label">SKUs Repriced (&gt;35% CMV)</div>
+                <div class="sim-stat-num" id="sim-skus-count" style="color:var(--navy)">—</div>
+              </div>
+              <div class="sim-stat">
+                <div class="sim-stat-label">Group CMV Shift</div>
+                <div class="sim-stat-num" id="sim-new-cmv" style="font-size:15px;color:var(--navy)">—</div>
+              </div>
+              <div class="sim-stat">
+                <div class="sim-stat-label">Selected-Period Profit Lift</div>
+                <div class="sim-stat-num" id="sim-period-uplift">—</div>
+              </div>
+              <div class="sim-stat">
+                <div class="sim-stat-label">Est. Annualized Profit Lift</div>
+                <div class="sim-stat-num" id="sim-annual-uplift">—</div>
+              </div>
+            </div>
+
+            <p class="sim-note">Formula mirrors <code>sql/03_menu_engineering_matrix.sql</code>: incremental price passes through net of 6% Simples Nacional tax and ~2.2% avg MDR, offset by lost contribution on elastic units.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">High-CMV Cost Leakage Audit (&gt;35% Target Threshold)</h2>
+            <p class="panel-subtitle">Exact 3-tier recipe BOM unit cost vs. menu price — sorted by incremental profit uplift under current simulator settings</p>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Product / SKU</th>
+                <th>Quadrant</th>
+                <th class="num">Units</th>
+                <th class="num">Curr. Price</th>
+                <th class="num">BOM / Unit Cost</th>
+                <th class="num">CMV %</th>
+                <th class="num">Suggested Price</th>
+                <th class="num">Price Lift</th>
+                <th class="num">Est. Profit Lift</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-menu-audit"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: MDR FEES, AR AGING & OPERATING HOURS -->
+    <section class="tab-panel" id="panel-ops" role="tabpanel" aria-labelledby="tab-ops">
+      <div class="grid-asymmetric">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Payment Settlement Mix vs. MDR Fee Burden</h2>
+              <p class="panel-subtitle">Meal Vouchers (6.0% MDR) generate over 41% of all merchant fees from under 15% of net sales</p>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart-mdr"></canvas>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Pix Checkout Shift Simulator</h2>
+              <p class="panel-subtitle">Quantify MDR savings from nudging Credit &amp; VR/VA checkout volume to 0%-fee Pix</p>
+            </div>
+          </div>
+          <div class="sim-box">
+            <div class="sim-row">
+              <div class="sim-row-head">
+                <label for="slider-pix">Credit &amp; VR Volume Shifted to Pix (0% MDR)</label>
+                <span class="sim-val" id="sim-pix-val">25%</span>
+              </div>
+              <input id="slider-pix" type="range" min="0" max="50" step="5" value="25" />
+            </div>
+            <div class="sim-metrics">
+              <div class="sim-stat">
+                <div class="sim-stat-label">Period MDR Saved</div>
+                <div class="sim-stat-num" id="sim-pix-period">—</div>
+              </div>
+              <div class="sim-stat">
+                <div class="sim-stat-label">Annualized MDR Saved</div>
+                <div class="sim-stat-num" id="sim-pix-annual">—</div>
+              </div>
+            </div>
+            <div class="sim-stat">
+              <div class="sim-stat-label">Hidden MDR Paid on 10% Service Fees (Pass-Through Tips)</div>
+              <div class="sim-stat-num" id="sim-tip-mdr" style="color:var(--amber);font-size:16px">—</div>
+            </div>
+            <p class="sim-note">Because card machines charge MDR on <code>Net Sales + 10% Service Fee</code>, shifting dine-in tables to QR-code Pix eliminates both sales MDR and hidden tip MDR.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Operating-Hour Productivity (Closed Mondays)</h2>
+              <p class="panel-subtitle">Saturday (7h) &amp; Sunday (4h) deliver 3.7×–3.8× Tuesday's hourly revenue — supporting a 2h Sunday brunch test</p>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart-weekday"></canvas>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Top Market-Basket Cross-Sell Pairs (6-Month SQL Self-Join)</h2>
+              <p class="panel-subtitle">Natural item pairings for high-margin combo pricing and counter upsells</p>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th class="num">#</th>
+                  <th>Item A</th>
+                  <th>Item B</th>
+                  <th class="num">Co-Orders</th>
+                  <th class="num">Combined Margin</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-basket"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Accounts Receivable Aging — Unpaid Gallery Partner Tabs (ON HOLD)</h2>
+            <p class="panel-subtitle">Snapshot as of 2026-11-30 • Anonymized neighboring commercial accounts</p>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Partner Account</th>
+                <th class="num">Unpaid Orders</th>
+                <th class="num">Oldest Unpaid</th>
+                <th class="num">Max Aging</th>
+                <th class="num">0–15 Days</th>
+                <th class="num">16–30 Days</th>
+                <th class="num">31+ Days</th>
+                <th class="num">Total Unpaid</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-ar"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Built by <strong>Eric Moraes</strong> — Marketing &amp; Commercial Data Analyst (MSc, Dublin Business School)</span>
+    <span>
+      <a href="https://github.com/eriicmr/cafe-unit-economics-bi" target="_blank" rel="noopener">GitHub Repo</a> ·
+      <a href="https://www.linkedin.com/in/eric--moraes/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="mailto:ericmoraes66@gmail.com">ericmoraes66@gmail.com</a>
+    </span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

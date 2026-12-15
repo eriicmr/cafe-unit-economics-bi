@@ -1,7 +1,11 @@
 # Specialty Café Operations, 3-Tier BOM Costing & Unit-Economics BI System
 
-**End-to-end commercial analytics & financial modeling case study (`Excel` → `Python ETL` → `SQL Star Schema` → `Power BI DAX`) built for a Brazilian specialty café & bistrô launch.**
+**End-to-end commercial analytics & financial modeling case study (`Excel` → `Python ETL` → `SQL Star Schema` → `Interactive BI & Power BI DAX`) built for a Brazilian specialty café & bistrô launch.**
 
+[![Live Interactive BI Dashboard](https://img.shields.io/badge/Launch%20Live%20BI%20Dashboard-162B4D?style=for-the-badge&logo=githubpages&logoColor=white)](https://eriicmr.github.io/cafe-unit-economics-bi/)
+
+> **Live Dashboard:** **[eriicmr.github.io/cafe-unit-economics-bi](https://eriicmr.github.io/cafe-unit-economics-bi/)** — 3-tab interactive web dashboard with live Month/Menu-Group/Payment slicers, Accrual-to-Cash waterfall, partitioned Menu Engineering Matrix, What-If Repricing Simulator, and Pix MDR Savings Simulator (zero login required).
+>
 > **Transparency & Privacy Disclosure:** The operational schema, 115-SKU menu architecture, 3-tier recipe bill-of-materials logic, and Brazilian POS/receivables rules were originally designed for a real specialty café launch lacking POS analytics. To protect client confidentiality, the business name (*Café Vereda • Bistrô*), partner/staff identities, supplier purchase prices, and 6-month transactional dataset (Jun–Nov 2026) have been fully anonymized and deterministically simulated (`seed = 42`) for portfolio demonstration.
 
 ---
@@ -122,10 +126,16 @@ cafe-unit-economics-bi/
 ├── powerbi/
 │   ├── DAX_Measures.dax                              # Complete DAX library (Cash Bridge, Menu Matrix, MoM)
 │   └── POWERBI_BUILD_GUIDE.md                        # Step-by-step Star Schema & 3-page report spec
+├── docs/
+│   ├── index.html                                    # Live 3-tab interactive GitHub Pages BI dashboard
+│   ├── styles.css                                    # Light editorial financial BI styling
+│   ├── app.js                                        # Client-side cross-filtering, Chart.js & simulators
+│   └── data.js                                       # Pre-aggregated JSON cube generated from Star Schema
 ├── scripts/
 │   ├── 01_build_star_schema.py                       # Reproducible ETL, BOM validator & 6m simulator
 │   ├── 02_run_sql_analysis.py                        # Executes all 5 SQL scripts & exports CSV outputs
-│   └── 03_generate_charts.py                         # Generates all 4 executive PNG charts
+│   ├── 03_generate_charts.py                         # Generates all 4 executive PNG charts
+│   └── 04_export_dashboard_data.py                   # Exports compact docs/data.js for live dashboard
 ├── outputs/
 │   ├── charts/                                       # High-resolution PNG charts embedded above
 │   └── sql_results/                                  # Verified CSV outputs from all 5 SQL queries
@@ -149,6 +159,9 @@ python scripts/02_run_sql_analysis.py
 
 # 3. Regenerate all 4 executive PNG charts
 python scripts/03_generate_charts.py
+
+# 4. Regenerate docs/data.js for the interactive GitHub Pages dashboard
+python scripts/04_export_dashboard_data.py
 ```
 
 ---

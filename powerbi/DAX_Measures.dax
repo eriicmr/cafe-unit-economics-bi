@@ -1,0 +1,127 @@
+// ============================================================================
+// Café Vereda • Bistrô — Power BI Core DAX Measures
+// Star Schema: fact_sales (Fact) -> dim_date, dim_menu, dim_payment_methods
+// ============================================================================
+
+// --- 1. TOP-LINE & VOLUME ---
+Gross Billed Sales =
+SUM ( fact_sales[gross_sales_brl] )
+
+Total Discounts =
+SUM ( fact_sales[applied_discount_brl] )
+
+Net Billed Sales (Accrual) =
+SUM ( fact_sales[net_sales_brl] )
+
+Units Sold =
+SUM ( fact_sales[qty] )
+
+Distinct Tickets =
+DISTINCTCOUNT ( fact_sales[order_id] )
+
+Average Ticket (R$) =
+DIVIDE ( [Net Billed Sales (Accrual)], [Distinct Tickets], 0 )
+
+Service Fee Pass-Through =
+SUM ( fact_sales[service_fee_brl] )
+
+// --- 2. DEDUCTIONS, RECEIVABLES & COUNTER CASH BRIDGE ---
+External Open Tabs (ON HOLD) =
+CALCULATE (
+    [Net Billed Sales (Accrual)],
+    dim_payment_methods[payment_method] = "ON HOLD"
+)
+
+Unpaid Open Tabs Balance =
+CALCULATE (
+    [Net Billed Sales (Accrual)],
+    dim_payment_methods[payment_method] = "ON HOLD",
+    ISBLANK ( fact_sales[paid_date] )
+)
+
+Staff Payroll Meals =
+CALCULATE (
+    [Net Billed Sales (Accrual)],
+    dim_payment_methods[payment_method] = "STAFF PAYROLL"
+)
+
+Net Sales Collected at Counter =
+CALCULATE (
+    [Net Billed Sales (Accrual)],
+    dim_payment_methods[is_counter_cash] = 1
+)
+
+Payment Processing Fees (MDR) =
+SUM ( fact_sales[payment_fee_brl] )
+
+Effective MDR % (On Counter Sales) =
+DIVIDE ( [Payment Processing Fees (MDR)], [Net Sales Collected at Counter], 0 )
+
+Estimated Sales Tax (6%) =
+SUM ( fact_sales[est_tax_brl] )
+
+Net Cash Collected (Pre-CMV) =
+SUM ( fact_sales[net_cash_pre_cmv_brl] )
+
+// --- 3. UNIT ECONOMICS & OPERATING CONTRIBUTION ---
+Total Production Cost (CMV) =
+SUM ( fact_sales[total_cmv_brl] )
+
+CMV % =
+DIVIDE ( [Total Production Cost (CMV)], [Net Billed Sales (Accrual)], 0 )
+
+Operating Contribution (Accrual) =
+SUM ( fact_sales[operating_contribution_brl] )
+
+Operating Contribution Margin % =
+DIVIDE ( [Operating Contribution (Accrual)], [Net Billed Sales (Accrual)], 0 )
+
+Net Cash Contribution at Counter =
+[Net Cash Collected (Pre-CMV)] - [Total Production Cost (CMV)]
+
+Cash-to-Accrual Gap (R$) =
+[Operating Contribution (Accrual)] - [Net Cash Contribution at Counter]
+
+// --- 4. MENU ENGINEERING (KASAVANA & SMITH MATRIX) ---
+// Volume threshold = 70% of average unit share (classic hospitality benchmark)
+Menu Mix Popularity Threshold =
+VAR ActiveSKUs =
+    CALCULATE ( DISTINCTCOUNT ( fact_sales[sku] ), ALLSELECTED ( dim_menu ) )
+VAR TotalUnitsAll =
+    CALCULATE ( [Units Sold], ALLSELECTED ( dim_menu ) )
+RETURN
+    DIVIDE ( TotalUnitsAll, ActiveSKUs ) * 0.70
+
+Avg Weighted Unit Contribution =
+VAR TotalContribution =
+    CALCULATE ( [Operating Contribution (Accrual)], ALLSELECTED ( dim_menu ) )
+VAR TotalUnitsAll =
+    CALCULATE ( [Units Sold], ALLSELECTED ( dim_menu ) )
+RETURN
+    DIVIDE ( TotalContribution, TotalUnitsAll, 0 )
+
+SKU Unit Contribution =
+DIVIDE ( [Operating Contribution (Accrual)], [Units Sold], 0 )
+
+Menu Engineering Quadrant =
+VAR HighPop = [Units Sold] >= [Menu Mix Popularity Threshold]
+VAR HighMargin = [SKU Unit Contribution] >= [Avg Weighted Unit Contribution]
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( [Units Sold] ), BLANK (),
+        HighPop && HighMargin, "Star (Protect & Promote)",
+        HighPop && NOT HighMargin, "Plowhorse (Reprice / Re-engineer)",
+        NOT HighPop && HighMargin, "Puzzle (Reposition / Upsell)",
+        "Dog (Audit or Prune)"
+    )
+
+// --- 5. TIME INTELLIGENCE ---
+Net Sales MoM % =
+VAR PrevMonthSales =
+    CALCULATE (
+        [Net Billed Sales (Accrual)],
+        DATEADD ( dim_date[date_key], -1, MONTH )
+    )
+RETURN
+    DIVIDE ( [Net Billed Sales (Accrual)] - PrevMonthSales, PrevMonthSales )

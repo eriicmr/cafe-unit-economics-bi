@@ -1,0 +1,5 @@
+account_holder,unpaid_orders,oldest_unpaid_date,max_days_past_due,bucket_0_15d_brl,bucket_16_30d_brl,bucket_31plus_d_brl,total_unpaid_brl
+Gallery Partner C (Design Studio),6,2026-10-20,41,128.52,25.2,12.51,166.23
+Gallery Partner A (Travel Agency),6,2026-11-04,26,61.92,53.01,0.0,114.93
+Gallery Partner B (Aesthetics Studio),1,2026-11-13,17,0.0,50.31,0.0,50.31
+Gallery Partner D (Wellness Clinic),2,2026-11-05,25,32.4,5.4,0.0,37.8

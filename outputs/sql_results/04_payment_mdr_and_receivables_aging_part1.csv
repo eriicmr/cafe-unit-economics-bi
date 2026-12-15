@@ -1,0 +1,8 @@
+payment_method,settlement_type,mdr_rate_pct,orders_count,net_sales_brl,sales_share_pct,total_mdr_paid_brl,mdr_on_service_fee_brl,share_of_total_mdr_pct
+Credit Card,Card/Voucher,3.5,632,33591.89,28.5,1227.44,50.03,46.6
+Meal Voucher (VR/VA),Card/Voucher,6.0,302,17301.22,14.7,1086.24,48.95,41.3
+Debit Card,Card/Voucher,1.5,383,20411.65,17.3,318.16,12.39,12.1
+Pix,Instant,0.0,707,36767.01,31.2,0.0,0.0,0.0
+Cash,Instant,0.0,90,5239.15,4.4,0.0,0.0,0.0
+STAFF PAYROLL,Payroll Deduction,0.0,78,2549.79,2.2,0.0,0.0,0.0
+ON HOLD,Receivable,0.0,85,2052.36,1.7,0.0,0.0,0.0

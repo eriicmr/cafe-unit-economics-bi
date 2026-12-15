@@ -1,0 +1,8 @@
+payment_method_id,payment_method,mdr_rate,is_counter_cash,settlement_type
+1,Pix,0.0,1,Instant
+2,Debit Card,0.015,1,Card/Voucher
+3,Credit Card,0.035,1,Card/Voucher
+4,Cash,0.0,1,Instant
+5,Meal Voucher (VR/VA),0.06,1,Card/Voucher
+6,ON HOLD,0.0,0,Receivable
+7,STAFF PAYROLL,0.0,0,Payroll Deduction

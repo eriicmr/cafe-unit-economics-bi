@@ -1,0 +1,30 @@
+sku,product_name,category,cost_source,unit_price_brl,verified_unit_cost_brl,unit_margin_brl,cmv_pct,cmv_status,target_price_35cmv_brl
+SKU-029,Escondidinho de costela,Pratos Principais,Recipe,29.9,17.85,12.05,59.7,CRITICAL (>45%),51.0
+SKU-012,Pão de queijo da mata (cogumelos e Brie),Nosso Café,Recipe,19.0,10.77,8.23,56.7,CRITICAL (>45%),31.0
+SKU-001,Ovos mexidos,Nosso Café,Recipe,15.0,7.58,7.42,50.5,CRITICAL (>45%),21.5
+SKU-011,Pão de queijo recheado (costela e gorgonzola),Nosso Café,Recipe,19.0,9.59,9.41,50.5,CRITICAL (>45%),27.5
+SKU-030,Escondidinho de carne seca,Pratos Principais,Recipe,35.0,16.85,18.15,48.1,CRITICAL (>45%),48.0
+SKU-025,Queijo quente,Sanduíches e Toasts,Recipe,16.0,7.47,8.53,46.7,CRITICAL (>45%),21.5
+SKU-022,Toast Parma,Sanduíches e Toasts,Recipe,39.9,18.01,21.89,45.1,CRITICAL (>45%),51.5
+SKU-036,Bife ancho em tiras,Pratos Principais,Recipe,47.0,20.91,26.09,44.5,ALERT (35-45%),59.5
+SKU-027,Maresia,Sanduíches e Toasts,Recipe,34.0,14.39,19.61,42.3,ALERT (35-45%),41.0
+SKU-034,Fettuccine com camarão,Pratos Principais,Recipe,52.0,20.92,31.08,40.2,ALERT (35-45%),60.0
+SKU-024,Paulistano,Sanduíches e Toasts,Recipe,26.0,10.23,15.77,39.3,ALERT (35-45%),29.0
+SKU-028,Misto da casa,Sanduíches e Toasts,Recipe,19.0,7.44,11.56,39.2,ALERT (35-45%),21.5
+SKU-018,Salada Verano,Saladas e Entradas,Recipe,35.9,13.84,22.06,38.6,ALERT (35-45%),39.5
+SKU-031,Risoto Mignon,Pratos Principais,Recipe,57.0,21.8,35.2,38.2,ALERT (35-45%),62.5
+SKU-038,Fettuccine com Burrata,Pratos Principais,Recipe,42.0,15.5,26.5,36.9,ALERT (35-45%),44.5
+SKU-023,Sanduíche da Casa,Sanduíches e Toasts,Recipe,42.0,15.31,26.69,36.5,ALERT (35-45%),43.5
+SKU-032,Risoto de costela,Pratos Principais,Recipe,54.0,19.5,34.5,36.1,ALERT (35-45%),55.5
+SKU-033,Risoto de cogumelos,Pratos Principais,Recipe,54.0,19.35,34.65,35.8,ALERT (35-45%),55.5
+SKU-026,Hot Honey,Sanduíches e Toasts,Recipe,28.0,9.88,18.12,35.3,ALERT (35-45%),28.0
+SKU-037,Frango à parmegiana,Pratos Principais,Recipe,39.0,13.29,25.71,34.1,ON TARGET (<=35%),39.0
+SKU-009,Croissant com ovos mexidos,Nosso Café,Recipe,22.0,7.49,14.51,34.0,ON TARGET (<=35%),22.0
+SKU-017,Salada Rubi,Saladas e Entradas,Recipe,37.9,12.41,25.49,32.7,ON TARGET (<=35%),37.9
+SKU-021,Toast Campestre,Sanduíches e Toasts,Recipe,32.8,10.47,22.33,31.9,ON TARGET (<=35%),32.8
+SKU-035,Tilápia grelhada,Pratos Principais,Recipe,39.0,11.71,27.29,30.0,ON TARGET (<=35%),39.0
+SKU-020,Salada colorida,Saladas e Entradas,Recipe,34.0,10.09,23.91,29.7,ON TARGET (<=35%),34.0
+SKU-019,Salada da terra,Saladas e Entradas,Recipe,32.9,9.72,23.18,29.5,ON TARGET (<=35%),32.9
+SKU-039,Torta de carne seca e cream cheese,Tortas,Recipe,23.0,6.75,16.25,29.3,ON TARGET (<=35%),23.0
+SKU-041,Torta de espinafre,Tortas,Recipe,23.0,5.53,17.47,24.0,ON TARGET (<=35%),23.0
+SKU-040,Torta de frango com requeijão,Tortas,Recipe,19.0,4.5,14.5,23.7,ON TARGET (<=35%),19.0

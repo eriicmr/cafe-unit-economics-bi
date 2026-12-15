@@ -1,0 +1,21 @@
+prep_base_code,prep_base_name,cooked_yield_g_ml,batch_cost_brl,cost_per_kg_l_brl
+P01,P01 — Base de risoto (arroz arbóreo a 70%),2200.0,63.0875,28.6761
+P02,P02 — Costela bovina cozida e desfiada,1200.0,113.535,94.6125
+P03,P03 — Molho de tomate rústico,2200.0,54.2625,24.6648
+P04,P04 — Creme de gorgonzola,1000.0,46.395,46.395
+P05,P05 — Purê de batata e mandioca,2200.0,25.81,11.7318
+P06,P06 — Purê de cabotiã com cream cheese,1800.0,32.8125,18.2292
+P07,P07 — Carne seca desfiada refogada,1000.0,84.925,84.925
+P08,P08 — Cebola caramelizada,500.0,14.638,29.276
+P09,P09 — Mix de cogumelos salteados,800.0,71.517,89.3962
+P10,P10 — Chimichurri,500.0,22.038,44.076
+P11,P11 — Maionese da casa,600.0,7.0675,11.7792
+P12,P12 — Creme de endro (dill) com limão siciliano,450.0,22.8055,50.6789
+P13,P13 — Gravlax de salmão,900.0,100.88,112.0889
+P14,P14 — Mel picante (hot honey),300.0,15.0,50.0
+P15,P15 — Arroz de brócolis,1100.0,9.485,8.6227
+P16,P16 — Vinagrete de feijão fradinho,700.0,10.126,14.4657
+P17,P17 — Massa de torta (base e tampa),550.0,10.7175,19.4864
+P18,P18 — Molho de iogurte com mostarda e mel,380.0,9.1605,24.1066
+P19,P19 — Vinagrete de melão com limão siciliano e mel,380.0,8.5905,22.6066
+P20,P20 — Crispy de cebola,350.0,5.9675,17.05

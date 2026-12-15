@@ -1,0 +1,197 @@
+sku,source_type,component_id,component_name,batch_qty,unit,line_batch_cost_brl
+SKU-001,Raw Ingredient,ING-064,Ovo,3.0,un,2.85
+SKU-001,Raw Ingredient,ING-032,Creme de leite fresco,15.0,ml,0.48
+SKU-001,Raw Ingredient,ING-051,Manteiga sem sal,14.0,g,0.728
+SKU-001,Raw Ingredient,ING-094,Sal,1.0,g,0.0035
+SKU-001,Raw Ingredient,ING-080,Pão filão fatiado,70.0,g,1.68
+SKU-001,Raw Ingredient,ING-012,Bacon,40.0,g,1.84
+SKU-009,Raw Ingredient,ING-033,Croissant,1.0,un,4.8
+SKU-009,Raw Ingredient,ING-064,Ovo,2.0,un,1.9
+SKU-009,Raw Ingredient,ING-032,Creme de leite fresco,10.0,ml,0.32
+SKU-009,Raw Ingredient,ING-051,Manteiga sem sal,8.0,g,0.416
+SKU-009,Raw Ingredient,ING-094,Sal,1.0,g,0.0035
+SKU-009,Raw Ingredient,ING-025,Cebolinha,2.0,g,0.048
+SKU-011,Raw Ingredient,ING-078,Pão de queijo grande,90.0,g,2.52
+SKU-011,Prep Base,P02,P02 — Costela bovina cozida e desfiada,60.0,g,5.6767
+SKU-011,Prep Base,P04,P04 — Creme de gorgonzola,30.0,g,1.3918
+SKU-012,Raw Ingredient,ING-078,Pão de queijo grande,90.0,g,2.52
+SKU-012,Prep Base,P09,P09 — Mix de cogumelos salteados,50.0,g,4.4698
+SKU-012,Raw Ingredient,ING-082,Queijo Brie,35.0,g,3.78
+SKU-017,Raw Ingredient,ING-055,Mix de folhas,70.0,g,2.38
+SKU-017,Raw Ingredient,ING-057,Morango,60.0,g,1.68
+SKU-017,Raw Ingredient,ING-084,Queijo de cabra,40.0,g,4.72
+SKU-017,Raw Ingredient,ING-099,Tomate cereja,40.0,g,0.88
+SKU-017,Raw Ingredient,ING-022,Castanha de baru,10.0,g,1.1
+SKU-017,Raw Ingredient,ING-102,Vinagre balsâmico,15.0,ml,0.63
+SKU-017,Raw Ingredient,ING-007,Azeite de oliva,15.0,ml,1.02
+SKU-017,Raw Ingredient,ING-094,Sal,1.0,g,0.0035
+SKU-018,Raw Ingredient,ING-055,Mix de folhas,70.0,g,2.38
+SKU-018,Raw Ingredient,ING-061,Muçarela de búfala,80.0,g,5.12
+SKU-018,Raw Ingredient,ING-050,Manjericão fresco,3.0,g,0.165
+SKU-018,Raw Ingredient,ING-074,Presunto Parma,30.0,g,5.04
+SKU-018,Prep Base,P19,P19 — Vinagrete de melão com limão siciliano e mel,50.0,g,1.1303
+SKU-019,Raw Ingredient,ING-055,Mix de folhas,80.0,g,2.72
+SKU-019,Raw Ingredient,ING-099,Tomate cereja,50.0,g,1.1
+SKU-019,Raw Ingredient,ING-013,Banana-da-terra,100.0,g,1.1
+SKU-019,Raw Ingredient,ING-083,Queijo coalho,80.0,g,3.84
+SKU-019,Raw Ingredient,ING-007,Azeite de oliva,12.0,ml,0.816
+SKU-019,Raw Ingredient,ING-097,Suco de limão,8.0,ml,0.144
+SKU-019,Raw Ingredient,ING-094,Sal,1.0,g,0.0035
+SKU-020,Raw Ingredient,ING-040,Filé de frango (peito),150.0,g,3.6
+SKU-020,Raw Ingredient,ING-067,Penne,40.0,g,0.64
+SKU-020,Raw Ingredient,ING-056,Mix de pimentões,40.0,g,0.64
+SKU-020,Raw Ingredient,ING-009,Azeitona preta,15.0,g,0.66
+SKU-020,Raw Ingredient,ING-099,Tomate cereja,40.0,g,0.88
+SKU-020,Raw Ingredient,ING-089,Rabanete,20.0,g,0.28
+SKU-020,Raw Ingredient,ING-090,Repolho roxo,30.0,g,0.27
+SKU-020,Raw Ingredient,ING-055,Mix de folhas,40.0,g,1.36
+SKU-020,Prep Base,P18,P18 — Molho de iogurte com mostarda e mel,50.0,g,1.2053
+SKU-020,Raw Ingredient,ING-007,Azeite de oliva,8.0,ml,0.544
+SKU-020,Raw Ingredient,ING-094,Sal,2.0,g,0.007
+SKU-021,Raw Ingredient,ING-081,Pão italiano,90.0,g,2.52
+SKU-021,Prep Base,P03,P03 — Molho de tomate rústico,50.0,g,1.2332
+SKU-021,Prep Base,P09,P09 — Mix de cogumelos salteados,60.0,g,5.3638
+SKU-021,Prep Base,P10,P10 — Chimichurri,15.0,g,0.6611
+SKU-021,Raw Ingredient,ING-002,Alho,8.0,g,0.256
+SKU-021,Raw Ingredient,ING-108,Óleo de soja,20.0,ml,0.18
+SKU-021,Raw Ingredient,ING-051,Manteiga sem sal,5.0,g,0.26
+SKU-022,Raw Ingredient,ING-081,Pão italiano,90.0,g,2.52
+SKU-022,Raw Ingredient,ING-082,Queijo Brie,60.0,g,6.48
+SKU-022,Raw Ingredient,ING-074,Presunto Parma,40.0,g,6.72
+SKU-022,Raw Ingredient,ING-044,Geleia de damasco,25.0,g,1.15
+SKU-022,Raw Ingredient,ING-022,Castanha de baru,8.0,g,0.88
+SKU-022,Raw Ingredient,ING-051,Manteiga sem sal,5.0,g,0.26
+SKU-023,Raw Ingredient,ING-077,Pão ciabatta,110.0,g,2.86
+SKU-023,Raw Ingredient,ING-028,Contrafilé,140.0,g,8.12
+SKU-023,Prep Base,P04,P04 — Creme de gorgonzola,50.0,g,2.3197
+SKU-023,Prep Base,P08,P08 — Cebola caramelizada,40.0,g,1.171
+SKU-023,Raw Ingredient,ING-093,Rúcula,15.0,g,0.45
+SKU-023,Raw Ingredient,ING-007,Azeite de oliva,5.0,ml,0.34
+SKU-023,Raw Ingredient,ING-094,Sal,2.0,g,0.007
+SKU-023,Raw Ingredient,ING-072,Pimenta-do-reino,0.5,g,0.0425
+SKU-024,Raw Ingredient,ING-079,Pão filão,100.0,g,2.2
+SKU-024,Raw Ingredient,ING-058,Mortadela especial,80.0,g,3.52
+SKU-024,Raw Ingredient,ING-083,Queijo coalho,60.0,g,2.88
+SKU-024,Raw Ingredient,ING-098,Tomate,40.0,g,0.38
+SKU-024,Raw Ingredient,ING-068,Picles,25.0,g,0.7
+SKU-024,Prep Base,P11,P11 — Maionese da casa,25.0,g,0.2945
+SKU-024,Raw Ingredient,ING-051,Manteiga sem sal,5.0,g,0.26
+SKU-025,Raw Ingredient,ING-076,Pão brioche artesanal,100.0,g,3.2
+SKU-025,Raw Ingredient,ING-086,Queijo muçarela,50.0,g,2.1
+SKU-025,Raw Ingredient,ING-088,Queijo prato,30.0,g,1.32
+SKU-025,Raw Ingredient,ING-087,Queijo parmesão,5.0,g,0.43
+SKU-025,Raw Ingredient,ING-051,Manteiga sem sal,8.0,g,0.416
+SKU-026,Raw Ingredient,ING-076,Pão brioche artesanal,100.0,g,3.2
+SKU-026,Raw Ingredient,ING-086,Queijo muçarela,50.0,g,2.1
+SKU-026,Raw Ingredient,ING-088,Queijo prato,30.0,g,1.32
+SKU-026,Raw Ingredient,ING-012,Bacon,40.0,g,1.84
+SKU-026,Prep Base,P14,P14 — Mel picante (hot honey),20.0,g,1.0
+SKU-026,Raw Ingredient,ING-051,Manteiga sem sal,8.0,g,0.416
+SKU-027,Raw Ingredient,ING-075,Pão (brioche ou italiano — definir),100.0,g,2.8
+SKU-027,Prep Base,P13,P13 — Gravlax de salmão,70.0,g,7.8462
+SKU-027,Prep Base,P12,P12 — Creme de endro (dill) com limão siciliano,35.0,g,1.7738
+SKU-027,Raw Ingredient,ING-099,Tomate cereja,40.0,g,0.88
+SKU-027,Raw Ingredient,ING-007,Azeite de oliva,8.0,ml,0.544
+SKU-027,Raw Ingredient,ING-002,Alho,2.0,g,0.064
+SKU-027,Raw Ingredient,ING-047,Limão siciliano,0.1,un,0.22
+SKU-027,Raw Ingredient,ING-051,Manteiga sem sal,5.0,g,0.26
+SKU-028,Raw Ingredient,ING-076,Pão brioche artesanal,100.0,g,3.2
+SKU-028,Raw Ingredient,ING-073,Presunto,40.0,g,1.44
+SKU-028,Raw Ingredient,ING-086,Queijo muçarela,50.0,g,2.1
+SKU-028,Raw Ingredient,ING-098,Tomate,30.0,g,0.285
+SKU-028,Raw Ingredient,ING-051,Manteiga sem sal,8.0,g,0.416
+SKU-029,Prep Base,P02,P02 — Costela bovina cozida e desfiada,150.0,g,14.1919
+SKU-029,Prep Base,P05,P05 — Purê de batata e mandioca,200.0,g,2.3464
+SKU-029,Raw Ingredient,ING-086,Queijo muçarela,30.0,g,1.26
+SKU-029,Raw Ingredient,ING-025,Cebolinha,2.0,g,0.048
+SKU-030,Prep Base,P07,P07 — Carne seca desfiada refogada,140.0,g,11.8895
+SKU-030,Prep Base,P06,P06 — Purê de cabotiã com cream cheese,200.0,g,3.6458
+SKU-030,Raw Ingredient,ING-087,Queijo parmesão,15.0,g,1.29
+SKU-030,Raw Ingredient,ING-096,Salsinha,1.0,g,0.026
+SKU-031,Prep Base,P01,P01 — Base de risoto (arroz arbóreo a 70%),200.0,g,5.7352
+SKU-031,Raw Ingredient,ING-043,Filé mignon (cubos),130.0,g,10.92
+SKU-031,Raw Ingredient,ING-003,Alho-poró,50.0,g,0.9
+SKU-031,Raw Ingredient,ING-051,Manteiga sem sal,20.0,g,1.04
+SKU-031,Raw Ingredient,ING-087,Queijo parmesão,20.0,g,1.72
+SKU-031,Raw Ingredient,ING-019,Caldo de galinha,180.0,ml,1.44
+SKU-031,Raw Ingredient,ING-094,Sal,2.0,g,0.007
+SKU-031,Raw Ingredient,ING-072,Pimenta-do-reino,0.5,g,0.0425
+SKU-032,Prep Base,P01,P01 — Base de risoto (arroz arbóreo a 70%),200.0,g,5.7352
+SKU-032,Prep Base,P02,P02 — Costela bovina cozida e desfiada,100.0,g,9.4612
+SKU-032,Prep Base,P20,P20 — Crispy de cebola,20.0,g,0.341
+SKU-032,Raw Ingredient,ING-051,Manteiga sem sal,15.0,g,0.78
+SKU-032,Raw Ingredient,ING-087,Queijo parmesão,20.0,g,1.72
+SKU-032,Raw Ingredient,ING-019,Caldo de galinha,180.0,ml,1.44
+SKU-032,Raw Ingredient,ING-096,Salsinha,1.0,g,0.026
+SKU-033,Prep Base,P01,P01 — Base de risoto (arroz arbóreo a 70%),200.0,g,5.7352
+SKU-033,Prep Base,P09,P09 — Mix de cogumelos salteados,90.0,g,8.0457
+SKU-033,Raw Ingredient,ING-051,Manteiga sem sal,15.0,g,0.78
+SKU-033,Raw Ingredient,ING-087,Queijo parmesão,20.0,g,1.72
+SKU-033,Raw Ingredient,ING-019,Caldo de galinha,180.0,ml,1.44
+SKU-033,Raw Ingredient,ING-008,Azeite trufado,5.0,ml,1.6
+SKU-033,Raw Ingredient,ING-096,Salsinha,1.0,g,0.026
+SKU-034,Raw Ingredient,ING-039,Fettuccine seco,100.0,g,2.2
+SKU-034,Raw Ingredient,ING-020,Camarão médio limpo,140.0,g,13.16
+SKU-034,Prep Base,P03,P03 — Molho de tomate rústico,120.0,g,2.9598
+SKU-034,Raw Ingredient,ING-002,Alho,5.0,g,0.16
+SKU-034,Raw Ingredient,ING-007,Azeite de oliva,15.0,ml,1.02
+SKU-034,Raw Ingredient,ING-106,Vinho branco seco,30.0,ml,1.14
+SKU-034,Raw Ingredient,ING-047,Limão siciliano,0.1,un,0.22
+SKU-034,Raw Ingredient,ING-096,Salsinha,2.0,g,0.052
+SKU-034,Raw Ingredient,ING-094,Sal,2.0,g,0.007
+SKU-035,Raw Ingredient,ING-042,Filé de tilápia,180.0,g,8.28
+SKU-035,Prep Base,P15,P15 — Arroz de brócolis,150.0,g,1.2934
+SKU-035,Prep Base,P16,P16 — Vinagrete de feijão fradinho,70.0,g,1.0126
+SKU-035,Raw Ingredient,ING-015,Batata-doce,60.0,g,0.48
+SKU-035,Raw Ingredient,ING-108,Óleo de soja,30.0,ml,0.27
+SKU-035,Raw Ingredient,ING-051,Manteiga sem sal,5.0,g,0.26
+SKU-035,Raw Ingredient,ING-097,Suco de limão,5.0,ml,0.09
+SKU-035,Raw Ingredient,ING-094,Sal,1.0,g,0.0035
+SKU-035,Raw Ingredient,ING-072,Pimenta-do-reino,0.3,g,0.0255
+SKU-036,Raw Ingredient,ING-016,Bife ancho,180.0,g,13.68
+SKU-036,Prep Base,P04,P04 — Creme de gorgonzola,90.0,g,4.1755
+SKU-036,Raw Ingredient,ING-039,Fettuccine seco,100.0,g,2.2
+SKU-036,Raw Ingredient,ING-051,Manteiga sem sal,15.0,g,0.78
+SKU-036,Raw Ingredient,ING-096,Salsinha,1.0,g,0.026
+SKU-036,Raw Ingredient,ING-094,Sal,2.0,g,0.007
+SKU-036,Raw Ingredient,ING-072,Pimenta-do-reino,0.5,g,0.0425
+SKU-037,Raw Ingredient,ING-040,Filé de frango (peito),180.0,g,4.32
+SKU-037,Raw Ingredient,ING-037,Farinha de trigo,20.0,g,0.13
+SKU-037,Raw Ingredient,ING-064,Ovo,0.5,un,0.475
+SKU-037,Raw Ingredient,ING-036,Farinha de rosca,40.0,g,0.56
+SKU-037,Prep Base,P03,P03 — Molho de tomate rústico,80.0,g,1.9732
+SKU-037,Raw Ingredient,ING-086,Queijo muçarela,60.0,g,2.52
+SKU-037,Raw Ingredient,ING-087,Queijo parmesão,10.0,g,0.86
+SKU-037,Raw Ingredient,ING-005,Arroz agulhinha,55.0,g,0.4125
+SKU-037,Raw Ingredient,ING-014,Batata inglesa,200.0,g,1.4
+SKU-037,Raw Ingredient,ING-108,Óleo de soja,70.0,ml,0.63
+SKU-037,Raw Ingredient,ING-094,Sal,3.0,g,0.0105
+SKU-038,Raw Ingredient,ING-039,Fettuccine seco,100.0,g,2.2
+SKU-038,Prep Base,P03,P03 — Molho de tomate rústico,120.0,g,2.9598
+SKU-038,Raw Ingredient,ING-018,Burrata,80.0,g,9.2
+SKU-038,Raw Ingredient,ING-050,Manjericão fresco,3.0,g,0.165
+SKU-038,Raw Ingredient,ING-007,Azeite de oliva,8.0,ml,0.544
+SKU-038,Raw Ingredient,ING-087,Queijo parmesão,5.0,g,0.43
+SKU-039,Prep Base,P17,P17 — Massa de torta (base e tampa),550.0,g,10.7175
+SKU-039,Prep Base,P07,P07 — Carne seca desfiada refogada,400.0,g,33.97
+SKU-039,Raw Ingredient,ING-030,Cream cheese,200.0,g,8.4
+SKU-039,Raw Ingredient,ING-064,Ovo,1.0,un,0.95
+SKU-040,Prep Base,P17,P17 — Massa de torta (base e tampa),550.0,g,10.7175
+SKU-040,Raw Ingredient,ING-040,Filé de frango (peito),600.0,g,14.4
+SKU-040,Raw Ingredient,ING-091,Requeijão cremoso,200.0,g,6.8
+SKU-040,Raw Ingredient,ING-023,Cebola,80.0,g,0.52
+SKU-040,Raw Ingredient,ING-002,Alho,10.0,g,0.32
+SKU-040,Raw Ingredient,ING-026,Cheiro-verde,10.0,g,0.22
+SKU-040,Raw Ingredient,ING-007,Azeite de oliva,30.0,ml,2.04
+SKU-040,Raw Ingredient,ING-094,Sal,8.0,g,0.028
+SKU-040,Raw Ingredient,ING-064,Ovo,1.0,un,0.95
+SKU-041,Prep Base,P17,P17 — Massa de torta (base e tampa),550.0,g,10.7175
+SKU-041,Raw Ingredient,ING-035,Espinafre,500.0,g,11.0
+SKU-041,Raw Ingredient,ING-092,Ricota fresca,300.0,g,8.4
+SKU-041,Raw Ingredient,ING-066,Palmito,200.0,g,9.2
+SKU-041,Raw Ingredient,ING-023,Cebola,80.0,g,0.52
+SKU-041,Raw Ingredient,ING-002,Alho,10.0,g,0.32
+SKU-041,Raw Ingredient,ING-007,Azeite de oliva,30.0,ml,2.04
+SKU-041,Raw Ingredient,ING-064,Ovo,2.0,un,1.9
+SKU-041,Raw Ingredient,ING-062,Noz-moscada,1.0,g,0.14
+SKU-041,Raw Ingredient,ING-094,Sal,8.0,g,0.028

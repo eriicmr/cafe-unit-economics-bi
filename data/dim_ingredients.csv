@@ -1,0 +1,109 @@
+ingredient_id,ingredient_name,price_unit,purchase_price_brl
+ING-001,Abóbora cabotiã (descascada),kg,9.5
+ING-002,Alho,kg,32.0
+ING-003,Alho-poró,kg,18.0
+ING-004,Amido de milho,kg,14.0
+ING-005,Arroz agulhinha,kg,7.5
+ING-006,Arroz arbóreo,kg,26.0
+ING-007,Azeite de oliva,L,68.0
+ING-008,Azeite trufado,L,320.0
+ING-009,Azeitona preta,kg,44.0
+ING-010,Açúcar,kg,5.5
+ING-011,Açúcar mascavo,kg,16.0
+ING-012,Bacon,kg,46.0
+ING-013,Banana-da-terra,kg,11.0
+ING-014,Batata inglesa,kg,7.0
+ING-015,Batata-doce,kg,8.0
+ING-016,Bife ancho,kg,76.0
+ING-017,Brócolis ninja,kg,16.0
+ING-018,Burrata,kg,115.0
+ING-019,Caldo de galinha,L,8.0
+ING-020,Camarão médio limpo,kg,94.0
+ING-021,Carne seca (traseiro),kg,66.0
+ING-022,Castanha de baru,kg,110.0
+ING-023,Cebola,kg,6.5
+ING-024,Cebola roxa,kg,9.5
+ING-025,Cebolinha,kg,24.0
+ING-026,Cheiro-verde,kg,22.0
+ING-027,Coentro,kg,24.0
+ING-028,Contrafilé,kg,58.0
+ING-029,Costela bovina com osso,kg,34.0
+ING-030,Cream cheese,kg,42.0
+ING-031,Creme azedo (sour cream),kg,48.0
+ING-032,Creme de leite fresco,L,32.0
+ING-033,Croissant,un,4.8
+ING-034,Endro fresco,kg,65.0
+ING-035,Espinafre,kg,22.0
+ING-036,Farinha de rosca,kg,14.0
+ING-037,Farinha de trigo,kg,6.5
+ING-038,Feijão fradinho seco,kg,15.0
+ING-039,Fettuccine seco,kg,22.0
+ING-040,Filé de frango (peito),kg,24.0
+ING-041,Filé de salmão com pele,kg,96.0
+ING-042,Filé de tilápia,kg,46.0
+ING-043,Filé mignon (cubos),kg,84.0
+ING-044,Geleia de damasco,kg,46.0
+ING-045,Iogurte natural integral,kg,18.0
+ING-046,Leite integral,L,6.0
+ING-047,Limão siciliano,un,2.2
+ING-048,Louro (folhas),kg,80.0
+ING-049,Mandioca,kg,9.0
+ING-050,Manjericão fresco,kg,55.0
+ING-051,Manteiga sem sal,kg,52.0
+ING-052,Mel,kg,48.0
+ING-053,Melão,kg,9.0
+ING-054,"Mix de cogumelos (champignon, shimeji, shiitake)",kg,54.0
+ING-055,Mix de folhas,kg,34.0
+ING-056,Mix de pimentões,kg,16.0
+ING-057,Morango,kg,28.0
+ING-058,Mortadela especial,kg,44.0
+ING-059,Mostarda,kg,24.0
+ING-060,Mostarda Dijon,kg,68.0
+ING-061,Muçarela de búfala,kg,64.0
+ING-062,Noz-moscada,kg,140.0
+ING-063,Orégano seco,kg,58.0
+ING-064,Ovo,un,0.95
+ING-065,Ovo pasteurizado líquido,kg,24.0
+ING-066,Palmito,kg,46.0
+ING-067,Penne,kg,16.0
+ING-068,Picles,kg,28.0
+ING-069,Pimenta branca,kg,95.0
+ING-070,Pimenta calabresa,kg,65.0
+ING-071,Pimenta calabresa em flocos,kg,65.0
+ING-072,Pimenta-do-reino,kg,85.0
+ING-073,Presunto,kg,36.0
+ING-074,Presunto Parma,kg,168.0
+ING-075,Pão (brioche ou italiano — definir),kg,28.0
+ING-076,Pão brioche artesanal,kg,32.0
+ING-077,Pão ciabatta,kg,26.0
+ING-078,Pão de queijo grande,kg,28.0
+ING-079,Pão filão,kg,22.0
+ING-080,Pão filão fatiado,kg,24.0
+ING-081,Pão italiano,kg,28.0
+ING-082,Queijo Brie,kg,108.0
+ING-083,Queijo coalho,kg,48.0
+ING-084,Queijo de cabra,kg,118.0
+ING-085,Queijo gorgonzola,kg,74.0
+ING-086,Queijo muçarela,kg,42.0
+ING-087,Queijo parmesão,kg,86.0
+ING-088,Queijo prato,kg,44.0
+ING-089,Rabanete,kg,14.0
+ING-090,Repolho roxo,kg,9.0
+ING-091,Requeijão cremoso,kg,34.0
+ING-092,Ricota fresca,kg,28.0
+ING-093,Rúcula,kg,30.0
+ING-094,Sal,kg,3.5
+ING-095,Sal grosso,kg,4.0
+ING-096,Salsinha,kg,26.0
+ING-097,Suco de limão,L,18.0
+ING-098,Tomate,kg,9.5
+ING-099,Tomate cereja,kg,22.0
+ING-100,Tomate pelado em lata,kg,18.0
+ING-101,Tomilho fresco,kg,65.0
+ING-102,Vinagre balsâmico,L,42.0
+ING-103,Vinagre de maçã,L,14.0
+ING-104,Vinagre de vinho branco,L,12.0
+ING-105,Vinagre de vinho tinto,L,12.0
+ING-106,Vinho branco seco,L,38.0
+ING-107,Vinho tinto seco,L,42.0
+ING-108,Óleo de soja,L,9.0

@@ -18,7 +18,7 @@
     <div class="topbar-inner">
       <div class="brand-block">
         <h1>Café Vereda • Bistrô — Commercial &amp; Unit-Economics BI</h1>
-        <p class="brand-meta">End-to-End Hospitality Analytics • Excel 3-Tier BOM → Python ETL → SQL Star Schema → Interactive BI &amp; Power BI DAX • By Eric Moraes</p>
+        <p class="brand-meta">Excel 3-Tier BOM → Python ETL → SQL Star Schema → Power BI DAX &amp; Interactive BI • Eric Moraes</p>
       </div>
       <nav class="topbar-actions" aria-label="Project links">
         <a class="header-link" href="https://github.com/eriicmr/cafe-unit-economics-bi/tree/main/sql" target="_blank" rel="noopener">View 5 SQL Scripts</a>
@@ -31,7 +31,7 @@
   <section class="control-bar" aria-label="Dashboard navigation and global filters">
     <div class="control-inner">
       <div class="tabs" role="tablist">
-        <button class="tab-btn active" id="tab-pnl" data-tab="pnl" role="tab" aria-selected="true">1. Executive P&amp;L &amp; Cash Bridge</button>
+        <button class="tab-btn active" id="tab-pnl" data-tab="pnl" role="tab" aria-selected="true">1. P&amp;L &amp; Cash Bridge</button>
         <button class="tab-btn" id="tab-menu" data-tab="menu" role="tab" aria-selected="false">2. Menu Engineering &amp; Repricing</button>
         <button class="tab-btn" id="tab-ops" data-tab="ops" role="tab" aria-selected="false">3. MDR Fees, AR Aging &amp; Ops</button>
       </div>
@@ -65,7 +65,7 @@
 
   <main class="container">
     <div class="disclosure-strip">
-      <span><strong>Portfolio Disclosure:</strong> Schema &amp; 3-tier recipe BOM built for a real specialty café launch; entity names, wholesale ingredient prices, and 6-month transactions (Jun–Nov 2026, 2,277 orders) are anonymized &amp; deterministically simulated.</span>
+      <span><strong>Data Note:</strong> Operational schema and 3-tier recipe BOM built for a real specialty café launch. Entity names, ingredient prices, and 6-month sales (Jun–Nov 2026, 2,277 orders) are anonymized and simulated (seed = 42).</span>
       <span class="filter-summary" id="active-filter-summary">All 6 Months | All Menu Groups | All Payment Methods</span>
     </div>
 
@@ -176,8 +176,8 @@
         <div class="panel">
           <div class="panel-header">
             <div>
-              <h2 class="panel-title">What-If Repricing Simulator</h2>
-              <p class="panel-subtitle">Stress-test lifting &gt;35% CMV SKUs back toward target while accounting for demand elasticity &amp; tax/MDR</p>
+              <h2 class="panel-title">Repricing Simulator</h2>
+              <p class="panel-subtitle">Model lifting &gt;35% CMV SKUs back toward target with demand elasticity, tax, and MDR</p>
             </div>
           </div>
 

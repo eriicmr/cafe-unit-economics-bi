@@ -1,5 +1,5 @@
 """
-Generate 4 publication-grade executive PNG charts from verified SQL outputs
+Generate 4 PNG charts (220 DPI) from verified SQL outputs
 for GitHub README embedding and portfolio walkthroughs.
 """
 

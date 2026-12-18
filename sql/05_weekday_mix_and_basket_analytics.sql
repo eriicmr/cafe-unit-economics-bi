@@ -59,3 +59,4 @@ GROUP BY a.sku, a.product_name, a.unit_margin_brl, b.sku, b.product_name, b.unit
 HAVING COUNT(*) >= 15
 ORDER BY co_occurrence_orders DESC, combined_unit_margin_brl DESC
 LIMIT 15;
+

@@ -52,3 +52,4 @@ SELECT
     ROUND(accrual_contribution_brl - counter_cash_contribution_brl, 2) AS cash_to_accrual_gap_brl
 FROM monthly_pnl
 ORDER BY year_month;
+

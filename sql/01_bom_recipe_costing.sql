@@ -102,3 +102,4 @@ SELECT
 FROM sku_unit_economics
 WHERE cost_source = 'Recipe'
 ORDER BY cmv_pct DESC;
+

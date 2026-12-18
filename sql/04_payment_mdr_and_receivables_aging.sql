@@ -62,3 +62,4 @@ SELECT
 FROM open_tabs
 GROUP BY account_holder
 ORDER BY total_unpaid_brl DESC;
+

@@ -89,3 +89,4 @@ SELECT
     ) AS est_6m_profit_uplift_brl
 FROM classified
 ORDER BY menu_group, total_contrib_brl DESC;
+
